@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — CURS</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">⨳</span><span class="logo-text">CURS</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html" class="active btn btn-sm">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p class="lead">Questions, ideas, or collaboration opportunities? We’d love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split contact-split">
+        <div>
+          <h2>Send a Message</h2>
+          <form class="form" action="https://formspree.io/f/your-form-id" method="POST">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send</button>
+            <p class="muted small">Tip: Replace the Formspree URL with your own form endpoint or email solution.</p>
+          </form>
+        </div>
+        <div>
+          <h2>Reach Us</h2>
+          <ul class="list">
+            <li>Email: <a href="mailto:your-email@cou.ac.bd">your-email@cou.ac.bd</a></li>
+            <li>Facebook: <a href="#">facebook.com/your-page</a></li>
+            <li>Address: Comilla University, Cumilla, Bangladesh</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="logo footer-logo"><span class="logo-mark">⨳</span><span class="logo-text">CURS</span></div>
+      <div class="container footer-base"><small>© <span id="year"></span> CURS</small></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
